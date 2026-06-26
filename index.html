@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerador de QR Code</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>📱 Gerador de QR Code</h1>
+    <p class="subtitle">Transforme qualquer texto ou link em um QR Code.</p>
+
+    <div class="control">
+      <label for="texto">Texto ou URL</label>
+      <input type="text" id="texto" placeholder="Ex: https://github.com/paulosardinha" autocomplete="off">
+    </div>
+
+    <button id="gerar" class="primary">Gerar QR Code</button>
+
+    <p id="aviso" class="aviso" role="alert"></p>
+
+    <div id="resultado" class="resultado" hidden>
+      <div class="qr-box">
+        <img id="qr" alt="QR Code gerado">
+      </div>
+      <a id="baixar" class="download" download="qrcode.png">⬇️ Baixar QR Code</a>
+    </div>
+  </main>
+
+  <footer>Desenvolvido por <a href="https://github.com/paulosardinha" target="_blank" rel="noopener">Paulo Sardinha</a></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
